@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>我的运维监控项目</title>
+    <style>
+        body { font-family: Arial; sans-serif; text-align: center; padding: 50px; }
+        .status { color: green; }
+    </style>
+</head>
+<body>
+    <h1>🚀 Web 服务器运行中</h1>
+    <p class="status">✅ 状态：正常</p>
+    <p>服务器时间: <span id="time"></span></p>
+    <script>
+        document.getElementById('time').innerText = new Date().toLocaleString();
+    </script>
+</body>
+</html>
